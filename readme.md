@@ -104,4 +104,4 @@ This project is suitable for:
 B.Tech Computer Science & Engineering  
 
 # If You Like This Project
-Give it a ⭐ on GitHub and feel free to f
+Give it a ⭐ on GitHub 
